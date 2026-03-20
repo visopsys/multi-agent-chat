@@ -1,0 +1,30 @@
+{
+  "providers": {
+    "openai": {
+      "enabled": false,
+      "apiKey": "sk-...",
+      "model": "gpt-4o",
+      "label": "GPT-4o"
+    },
+    "anthropic": {
+      "enabled": false,
+      "apiKey": "sk-ant-...",
+      "model": "claude-sonnet-4-20250514",
+      "label": "Claude Sonnet"
+    },
+    "gemini": {
+      "enabled": false,
+      "apiKey": "AIza...",
+      "model": "gemini-2.5-pro",
+      "label": "Gemini 2.5 Pro"
+    },
+    "grok": {
+      "enabled": false,
+      "apiKey": "xai-...",
+      "model": "grok-3",
+      "baseUrl": "https://api.x.ai/v1",
+      "label": "Grok-3"
+    }
+  },
+  "systemPrompt": "You are a helpful assistant."
+}
