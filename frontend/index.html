@@ -1,47 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Multi-Agent Chat</title>
-  <link rel="stylesheet" href="/src/style.css" />
 </head>
+
 <body>
-  <div id="app">
-    <!-- Sidebar -->
-    <aside id="sidebar">
-      <div class="sidebar-header">
-        <h1 class="app-title">Multi-Agent Chat</h1>
-        <button id="new-chat-btn" title="New Chat">+</button>
-      </div>
-      <nav id="session-list">
-        <!-- Session items injected by JS -->
-      </nav>
-    </aside>
-
-    <!-- Main content -->
-    <main id="main">
-      <div id="panels-container">
-        <!-- Response panels injected by JS -->
-        <div id="empty-state">
-          <p>Configure your API keys in <code>config.json</code>, then send a prompt.</p>
-        </div>
-      </div>
-
-      <div id="input-area">
-        <form id="prompt-form">
-          <textarea
-            id="prompt-input"
-            placeholder="Send a message to all providers…"
-            rows="1"
-            autofocus
-          ></textarea>
-          <button type="submit" id="send-btn">Send</button>
-        </form>
-      </div>
-    </main>
-  </div>
-
-  <script type="module" src="/src/main.js"></script>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
 </body>
+
 </html>
